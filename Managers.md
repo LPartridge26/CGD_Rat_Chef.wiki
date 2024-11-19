@@ -30,6 +30,6 @@ The Rat Spawn and Chef Spawn are actors in the asset map and can be moved around
 
 
 
-# Function added to Game Mode
+## Function added to Game Mode
 
 Inside the Game Mode, there are now working references to the BP Actors of the player characters. They are called "Rat BP" and "Chef BP"
