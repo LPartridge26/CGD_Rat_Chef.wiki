@@ -17,3 +17,15 @@ The game is rated PEGI 12.
 
 
 
+# Gameplay
+
+## Map
+## State transition diagram
+## Flowchart detailing core game flow
+## Gameplay mechanics
+
+# Technical
+## Game Engine
+## Audio
+## UI
+## Gantt chart 
