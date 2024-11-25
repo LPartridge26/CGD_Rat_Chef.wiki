@@ -7,9 +7,10 @@
 As the chef your goal is to fulfill orders in the time (working day) that you have. As the rat your goal is to sabotage the chef and prevent orders from being sent out. 
 
 ## Target audience and PEGI rating
-The game is rated PEGI 12.
+The game is rated PEGI 7 
 
 ## Genre(s)
+Multiplayer
 
 ## Game flow summary
 
