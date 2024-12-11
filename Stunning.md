@@ -28,4 +28,6 @@ If your simply looking to stun the rat with no special effect, then attach the r
 # How to Apply a New Effect
 If you have created a new Niagara System, then before setting stunned to true, set the "Effect Type" to you new effect. This variable is stored in BP_RatCharacter and will automatically set the effect to play when the rat is stunned.
 
+![image](https://github.com/user-attachments/assets/cbf9501d-7f8a-409b-8b32-abfd17cacc13)
+
 
