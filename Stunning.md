@@ -1,5 +1,5 @@
 # How It Works
-If the rat is in range of the chef and is also being looked at, depending on the item held, the rat can be stunned
+If the rat is in range of the chef and is also being looked at, depending on the item held, the rat can be stunned. During the Alpha Test two stun types have been made.
 
 Stunning the rat when holding a spatula
 
