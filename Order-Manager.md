@@ -9,3 +9,7 @@
 **The orders will lerp when an order is completed or the order timer has ran out.**
 <img width="977" alt="image" src="https://github.com/user-attachments/assets/dd5c7389-3604-4722-a98d-53bdcf05a1ca">
 <img width="835" alt="image" src="https://github.com/user-attachments/assets/bda5c0b6-9400-4451-852d-ffcfda3476ca">
+
+**When the final order is attempted to be served - the code will check to make sure that the order for that is present. Assuming it is it will delete the lowest order that is present and will lerp any orders behind it.**
+![image](https://github.com/user-attachments/assets/c7a9df74-b75f-4c10-80fa-d46535a4b66d)
+
