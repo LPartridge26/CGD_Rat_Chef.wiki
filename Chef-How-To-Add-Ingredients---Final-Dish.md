@@ -1,3 +1,4 @@
+# How to make an ingredient work with the existing system.
 **To add an ingredient to a spawner you must change the Spawner Type to the correct ingredient**
 
 ![image](https://github.com/user-attachments/assets/4b268352-4e30-4254-99e9-3d5fd7663842)
