@@ -2,6 +2,8 @@
 
 ## Hunger bar
 
+![image](https://github.com/user-attachments/assets/f4410d57-dfc8-4a54-8caf-741db330afa7)
+
 The Rat has a hunger bar that decreases as time goes on.
 
 If the hunger bar reaches 0, the rat's walk speed is decreased
