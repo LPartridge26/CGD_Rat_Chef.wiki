@@ -1,22 +1,22 @@
-#Overview
+# Overview
 
-##Hunger bar
+## Hunger bar
 
 The Rat has a hunger bar that decreases as time goes on.
 
 If the hunger bar reaches 0, the rat's walk speed is decreased
 
-##Food 
+## Food 
 
 There are currently two types of food: Big food and Small food.
 
-###Big food
+### Big food
 
 - Higher food quality value 
 - Spawns at random + less often (see **big food spawning system**)
 - Rat has **one food slot** that can only hold **one big food object**
 
-###Small food
+### Small food
 
 - Lower food quality value
 - Spawns more often 
