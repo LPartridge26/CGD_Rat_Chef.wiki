@@ -27,4 +27,4 @@ There are currently two types of food: Big food and Small food.
 
 ## Big food spawning system
 
-Big food pieces spawn at various points in the map, but only a specific number are "active" at one time. This changes every couple of seconds (**interval time value** can be changed in script)
+Big food pieces spawn at various points in the map, but only one at a time! 
