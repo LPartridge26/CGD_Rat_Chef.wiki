@@ -1,6 +1,12 @@
 # How to make an ingredient work with the existing system.
 
-### This is old as any ingredient should now work with any minigame.
+**### This is old as any ingredient should now work with any minigame.**
+
+
+
+
+
+
 
 **To add an ingredient to a spawner you must change the Spawner Type to the correct ingredient**
 
