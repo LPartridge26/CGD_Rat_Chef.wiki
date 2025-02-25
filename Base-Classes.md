@@ -19,4 +19,8 @@ Lives in the world to be interacted with from a player, when StartGame is called
 Holds reference to the `BP_MinigameBase` that spawned it to call AddScore and receive Tap/Hold input
 ### Derived
 - `UI_FryingMiniGame`
-- `UI_Minigame_Test`
+- `UI_FishingMiniGame`
+- `UI_MixingGui`
+- `UI_Minigame_Pipes`
+- `UI_MiniGame_Wires`
+- `UI_MiniGame_Poop`
