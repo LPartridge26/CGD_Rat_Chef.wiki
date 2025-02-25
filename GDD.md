@@ -26,3 +26,20 @@ Be careful though! If the chef gets a hold of you, he can whack you and stun you
 Our game will feature a bright, cartoonish, low poly art style that is clear and distinct. Items and areas of interest will be easily identifiable.
 
 Interactions between the rat and the chef occur similarly to how they take place in the Tom and Jerry show, such as the mouse being flattened / flung around the kitchen. These will not feature any realistic violence in order to keep with the requirements for the PEGI 7 rating and to keep with the cartoonish theme.
+
+## Audio Feel
+The game’s audio will be inspired by old style cartoons such as Tom and Jerry and Looney Tunes. The tracks will generally be fun, fast paced and upbeat to match the gameplay, and will feature a hint of whimsicalness while also being quite mellow and soft. As the game is supposed to be a light, fun experience, we will avoid shrill and harsh sounding audio. 
+
+## Monetization
+Release on Steam no in-game monetisation's of any sort. 
+
+## Game Loop
+### Chef
+The chef’s main goal is to fulfil orders via the minigames that are around the kitchen. The chef can stun the rat by hitting it with objects. 
+### Rat
+The rat’s main goal is to stop the chef fulfilling orders, by disrupting them in the kitchen via minigames.  
+
+## Shared User Interface
+The players will both share a screen and therefore the User Interface must be created to take into account of that.  
+The minigames that both players will play will be away from the middle of the screen in order to draw the player’s eyes away from the other player’s screen. 
+The over round and score Gui will be shared across both screens as there is no reason for it to be individual. 
