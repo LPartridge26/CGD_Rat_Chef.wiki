@@ -40,6 +40,16 @@ The chef’s main goal is to fulfil orders via the minigames that are around the
 The rat’s main goal is to stop the chef fulfilling orders, by disrupting them in the kitchen via minigames.  
 
 ## Shared User Interface
-The players will both share a screen and therefore the User Interface must be created to take into account of that.  
-The minigames that both players will play will be away from the middle of the screen in order to draw the player’s eyes away from the other player’s screen. 
-The over round and score Gui will be shared across both screens as there is no reason for it to be individual. 
+- The players will both share a screen and therefore the User Interface must be created to take into account of that.  
+- The minigames that both players will play will be away from the middle of the screen in order to draw the player’s eyes away from the other player’s screen. 
+- The over round and score Gui will be shared across both screens as there is no reason for it to be individual. 
+
+## Game Balance
+The gameplay will need to be balanced so that neither player has too much or too little to do as this will detract from the players enjoyment. The main problem with difficulty in our game relates to the fact that while the chef has their own goals independent of the rat, all activities for the rat must involve negatively affecting the chef’s progress, thus adding even more tasks for the chef to complete. One way to combat this is making the rats minigames more difficult or making them take more time to complete, this will give the chef more time to catch up with tasks. Another way to avoid this issue is giving the chef a way to stun the rat which both gives the chef more time to complete tasks while also making the rats gameplay more involved as they will need to avoid the chef. 
+
+## Player Feedback
+We will utilize both audio and visual cues in order to give the player feedback when they accomplish certain actions as either a rat or a chef such as completing a minigame. 
+We will also utilize some form of onboarding such as flashing icons or in game directions to guide the player in order to avoid leaving them confused and becoming frustrated. 
+
+## Summary
+In summary we are creating a couch co-op game that will contain cartoony comedy that can be played by both children and adults. It will contain exaggerated violence but will clearly be non – realistic as to not frighten children and to ensure a Pegi 7 rating. 
