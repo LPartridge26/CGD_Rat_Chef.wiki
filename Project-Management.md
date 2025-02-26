@@ -2,4 +2,4 @@ For project management, we use Trello to assign tasks and keep up to date with p
 
 ![Screenshot 2025-02-26 153600](https://github.com/user-attachments/assets/9b0af0f8-54c3-4036-a272-89993342e46b)
 
-# ## Meetings and general communication
+##  Meetings and general communication
