@@ -5,3 +5,9 @@ For project management, we use Trello to assign tasks and keep up to date with p
 
 ##  Meetings and general communication
 We use Teams for our weekly online meetings. Generally, we set a time and date for these meetings on the Tuesday in person sessions. We then send a message to everyone in the Teams chat reminding them of the time and date of the online meeting, just in case someone was absent from the in person session.
+
+## Milestone requirements
+
+We create a document and share it in our teams chat of the elements we need for specific milestones, giving everyone a clear list of what needs to be achieved for certain dates.
+For example, our Beta list:
+![image](https://github.com/user-attachments/assets/2342721b-cdb2-4504-b7d3-cf7383b6d850)
