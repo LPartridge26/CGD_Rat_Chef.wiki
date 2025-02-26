@@ -9,7 +9,7 @@ This is a competitive couch co-op game with a focus on old cartoon inspired come
 ## Target Audience
 Our Pegi Rating is 7 as although there will be violence it will be non-realistic and not detailed. The violence will also be very mild. We will also have the Violence descriptor due to the violence that is within the game. 
 
-![pegi7](https://github.com/user-attachments/assets/b29e62cd-295a-45cf-a795-4c7bf8aa49c3)
+![image](https://github.com/user-attachments/assets/e6e5fb9f-f310-4491-aaf6-b545e1ed568c)
 ![image](https://github.com/user-attachments/assets/95a20deb-de1d-4925-ad6f-3dff8cf2a35a)
 
 ## Unique Selling Point
