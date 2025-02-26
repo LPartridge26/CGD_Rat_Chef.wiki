@@ -1,3 +1,10 @@
+## Minigame Overview
+Minigames are placed around the map and have two types:
+- Chef only minigames
+- Chef/Rat minigames
+
+## Creating Minigames
+
 1. Create a interactable minigame by creating a child class of `BP_MiniGameBase` and name.
 ***
 ![image](https://github.com/user-attachments/assets/eda717a4-360d-49d9-b940-9ef96a821cf5)
