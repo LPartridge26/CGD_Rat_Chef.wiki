@@ -9,8 +9,8 @@ This is a competitive couch co-op game with a focus on old cartoon inspired come
 ## Target Audience
 Our Pegi Rating is 7 as although there will be violence it will be non-realistic and not detailed. The violence will also be very mild. We will also have the Violence descriptor due to the violence that is within the game. 
 
-<img src="https://github.com/user-attachments/assets/e6e5fb9f-f310-4491-aaf6-b545e1ed568c" width="300">
-<img src="https://github.com/user-attachments/assets/95a20deb-de1d-4925-ad6f-3dff8cf2a35a" width="300">
+<img src="https://github.com/user-attachments/assets/e6e5fb9f-f310-4491-aaf6-b545e1ed568c" height="300">
+<img src="https://github.com/user-attachments/assets/95a20deb-de1d-4925-ad6f-3dff8cf2a35a" height="300">
 
 ## Unique Selling Point
 The game is intended to be a mixture of the best bits of games like - ‘Who’s your daddy’, ‘Overcooked’ and ‘I am bread’. We want to include the comedic multiplayer aspect of ‘Who’s your daddy’ and ‘I am bread’ along with the cooking management of ‘Overcooked’ combined with old school style cartoons like ‘Tom and Jerry’ to create a truly unique experience that can be enjoyed by the whole family. 
