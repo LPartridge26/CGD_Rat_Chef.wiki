@@ -6,6 +6,10 @@ A competitive multiplayer game where a rat and a chef complete minigames to sabo
 ## Genre
 This is a competitive couch co-op game with a focus on old cartoon inspired comedy and a party style gameplay. 
 
+## Game Design Pillars
+Our 3 main game design pillars are:
+Multiplayer, Couch party game, Time management. 
+
 ## Target Audience
 Our Pegi Rating is 7 as although there will be violence it will be non-realistic and not detailed. The violence will also be very mild. We will also have the Violence descriptor due to the violence that is within the game. 
 
