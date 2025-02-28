@@ -33,9 +33,13 @@ This is necessary as the walls do not check for collision, and are just permenan
 Test!
 
 Common Issues:
+
 No logic at all/ Object is invisible -> Object was probably made as a duplicate and not a child
+
 Object is always solid -> Hidden in game not checked
+
 I can move the object in the editor but the rotation/ position is off within the game -> check that the static mesh is set to moveable
+
 ![image](https://github.com/user-attachments/assets/7ddfbf5b-8866-4570-a77d-66f44a57a158)
 
 
