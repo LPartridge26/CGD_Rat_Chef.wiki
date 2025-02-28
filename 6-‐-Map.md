@@ -26,6 +26,7 @@ Set object to HiddenInGame in the outliner. This hides the original object.
 6 (Optional).
 If the object is a wall, then add an additional tag called wall
 ![image](https://github.com/user-attachments/assets/4f9c6c29-43f5-423f-8fde-32633d4d513b)
+
 This is necessary as the walls do not check for collision, and are just permenantly tranpsarent for the rat.
 
 7.
